@@ -78,7 +78,3 @@ This dashboard analyzes transaction-level performance and spending behavior.
 This project demonstrates how a **single source of data** can be effectively leveraged to build **multiple Power BI dashboards** addressing different business perspectives — customer analytics and transaction analytics.  
 The dashboards provide clear, actionable insights that can help stakeholders improve customer targeting, increase revenue, and enhance overall credit card performance.
 
----
-
-## 📁 Project Structure
-
